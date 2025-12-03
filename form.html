@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formulario</title>
+  <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+  <form class="formulario">
+    <h2>Formulário</h2>
+
+    <h3>Informaçoes do cliente</h3>
+    <label>Nome</label>
+    <input type="text" name="Nome">
+
+    <label>Sobrenome</label>
+    <input type="text" name="Sobrenome">
+
+    <label>E-mail</label>
+    <input type="text" name="E-mail">
+
+    <label>Telefone (opcional)</label>
+    <input type="text" name="Telefone">
+
+    <h3>Informaçoes do pedido</h3>
+    <label>Produto/serviço</label>
+    <input type="text" name="Produto">
+
+    <label>Quantidade do produto</label>
+    <input type="number" name="Quantidade" max="5">
+
+    <label>Entrega/retirada</label>
+    <select>
+      <option>Entrega</option>
+      <option>Retirada</option>
+    </select>
+
+    <label>Endereço de entrega</label>
+    <input type="text" name="Endereco">
+
+    <label>Data da entrega/retirada</label>
+    <input type="date" name="Data">
+
+    <h3>Preferências e escolhas</h3>
+    <label>Tamanho ou opção do produto:</label>
+    <div class="grupo">
+      <input type="radio" name="mls">100ml
+      <input type="radio" name="mls">200ml
+      <input type="radio" name="mls">250ml
+    </div>
+
+    <label>Selecione o brinde:</label>
+    <div class="grupo">
+      <input type="radio" name="brinde">Frasco portátil
+      <input type="radio" name="brinde">Incenso
+      <input type="radio" name="brinde">Aromatizante
+      <input type="radio" name="brinde">Velas
+    </div>
+
+    <label>Categoria ou tipo do pedido:</label>
+    <div class="grupo">
+      <input type="radio" name="categ">Perfume arabe
+      <input type="radio" name="categ">Perfume importado
+    </div>
+
+    <label>Observações adicionais</label>
+    <textarea></textarea>
+
+    <div class="grupo">
+      <input type="checkbox"> Aceito os termos e condiçoes
+    </div>
+
+    <button type="submit">Finalizar pedido</button>
+  </form>
+</body>
+</html>
